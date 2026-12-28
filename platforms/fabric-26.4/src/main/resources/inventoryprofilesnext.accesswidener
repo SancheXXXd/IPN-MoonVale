@@ -1,0 +1,17 @@
+accessWidener	v1	official
+
+
+accessible method net/minecraft/world/item/ItemStack <init> (Lnet/minecraft/core/Holder;ILnet/minecraft/core/component/PatchedDataComponentMap;)V
+accessible field net/minecraft/core/component/DataComponentPatch map Lit/unimi/dsi/fastutil/objects/Reference2ObjectMap;
+
+accessible field net/minecraft/client/gui/screens/inventory/AbstractContainerScreen leftPos I
+accessible field net/minecraft/client/gui/screens/inventory/AbstractContainerScreen topPos I
+accessible field net/minecraft/client/gui/screens/inventory/AbstractContainerScreen imageWidth I
+accessible field net/minecraft/client/gui/screens/inventory/AbstractContainerScreen imageHeight I
+accessible method net/minecraft/client/gui/screens/inventory/AbstractContainerScreen getHoveredSlot ()Lnet/minecraft/client/gui/components/inventory/SlotWidget;
+
+accessible field net/minecraft/client/gui/screens/inventory/MerchantScreen selectedOfferIndex I
+accessible field net/minecraft/client/gui/screens/inventory/MerchantScreen tradeArea Lnet/minecraft/client/gui/components/ScrollableLayout;
+accessible method net/minecraft/client/gui/screens/inventory/MerchantScreen selectTrade (I)V
+accessible class net/minecraft/client/gui/screens/inventory/MerchantScreen$TradeOfferButton
+accessible field net/minecraft/client/gui/screens/inventory/MerchantScreen$TradeOfferButton offer Lnet/minecraft/world/item/trading/MerchantOffer;

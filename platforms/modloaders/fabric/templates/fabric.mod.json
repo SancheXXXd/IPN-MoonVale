@@ -1,0 +1,28 @@
+{
+    "schemaVersion": 1,
+    "id": "${MODID}",
+    "version": ${VERSION},
+    "name": ${DISPLAY_NAME},
+    "description": ${DESCRIPTION},
+    ${AUTHORS}
+    ${CONTRIBUTORS}
+    "contact": {
+        "homepage": ${WIKI},
+        "issues": ${ISSUES},
+        "sources": "https://github.com/SancheXXXd/IPN-MoonVale"
+    },
+    "license": ${LICENSE},
+    "icon": ${ICON},
+    "environment": "client",
+    "entrypoints": {
+        ${ENTRY_POINTS}
+    },
+    ${MIXINS}
+    ${ACCESS_WIDENER}
+    "depends": {
+        ${GENERATED_DEPENDENCIES},
+        "java": ">=25",
+        "fabricloader": ">=0.20.1",
+        "fabric-api": "*"
+    }
+}

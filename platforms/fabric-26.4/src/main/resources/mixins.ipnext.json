@@ -1,0 +1,29 @@
+{
+    "required":           true,
+    "minVersion":         "0.8",
+    "package":            "org.anti_ad.mc.ipnext.mixin",
+    "compatibilityLevel": "JAVA_25",
+    "mixins":             [
+    ],
+    "client":             [
+        "IMixinBucketItem",
+        "IMixinContainerScreen",
+        "IMixinFluid",
+        "IMixinKeyBinding",
+        "IMixinSlot",
+        "MixinClientPlayNetworkHandler",
+        "MixinContainerScreen",
+        "MixinGameRenderer",
+        "MixinGuiCloseC2SPacket",
+        "MixinInGameHud",
+        "MixinItemGroup",
+        "MixinMinecraftClient",
+        "MixinPlayerInteractionManagerForLockedSlotsMovePrevention",
+        "MixinPlayerInventory",
+        "MixinScreen"
+    ],
+    "injectors":          {
+        "defaultRequire": 1
+    },
+    "plugin":             "org.anti_ad.mc.ipnext.mixinhelpers.IPNOptiFabricMixinPlugin"
+}
